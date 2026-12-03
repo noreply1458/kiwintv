@@ -372,9 +372,6 @@ http://186.148.196.67:8900/play/a0ar
 #EXTINF:-1 tvg-id="TyC Sports B" tvg-logo="https://iili.io/JKrHXh7.png" group-title="Deportes",TyC Sports B
 http://181.232.188.21:8282/play/a05h/index.m3u8
 
-#EXTINF:-1 tvg-id="TyC Sports C" tvg-logo="https://iili.io/JKrHXh7.png" group-title="Deportes",TyC Sports C
-https://a59.azplay58.me/hls/streama268944/index.m3u8?cst=1061bbf5ea3f61be7e221c9ffe155bee
-
 #EXTINF:-1 tvg-id="TyC Sports Internacional" tvg-logo="https://iili.io/JKrHXh7.png" group-title="Deportes",TyC Sports Internacional
 http://190.131.243.54:9000/play/a0kb/index.m3u8
 
