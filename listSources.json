@@ -31,6 +31,8 @@
     { "name": "PlayTV", "url": "https://ia800901.us.archive.org/7/items/prueba9_202607/prueba.9/prueba9.json", "groupOverride": null },
     { "name": "plutoAr", "url": "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/refs/heads/main/playlists/plutotv_ar.m3u", "groupOverride": null },
     { "name": "samsungtv", "url": "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/refs/heads/main/playlists/samsungtvplus_es.m3u", "groupOverride": null },
+    { "name": "plexES", "url": "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/refs/heads/main/playlists/plex_es.m3u", "groupOverride": null },
     { "name": "Killerchannels", "url": "https://raw.githubusercontent.com/ENZO800-ui/OndoTv.apk/refs/heads/main/Killerchannels.json", "groupOverride": null }
+    
   ]
 }
