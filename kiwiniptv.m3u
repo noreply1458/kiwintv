@@ -381,6 +381,9 @@ http://190.7.19.197:9000/play/a037/index.m3u8
 #EXTINF:-1 tvg-id="TNT Sports Premium B" tvg-logo="https://i.postimg.cc/SNVhRwBK/tnt-sports-premium.png" group-title="Deportes",TNT Sports Premium B
 http://138.121.113.213:8001/play/a06z/index.m3u8
 
+#EXTINF:-1 tvg-id="TNT Sports Premium C" tvg-logo="https://i.postimg.cc/SNVhRwBK/tnt-sports-premium.png" group-title="Deportes",TNT Sports Premium C
+http://178.83.141.235:8000/play/a03c
+
 #EXTINF:-1 tvg-id="ESPN Premium A" tvg-logo="https://i.postimg.cc/MG9tgJrh/espn-premium.png" group-title="Deportes",ESPN Premium A
 http://190.7.19.197:9000/play/a038/index.m3u8
 
