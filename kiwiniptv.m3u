@@ -387,6 +387,12 @@ http://190.7.19.197:9000/play/a038/index.m3u8
 #EXTINF:-1 tvg-id="ESPN Premium B" tvg-logo="https://i.postimg.cc/MG9tgJrh/espn-premium.png" group-title="Deportes",ESPN Premium B
 http://45.188.229.33:8000/play/a1di/index.m3u8
 
+#EXTINF:-1 tvg-id="ESPN Premium C" tvg-logo="https://i.postimg.cc/MG9tgJrh/espn-premium.png" group-title="Deportes",ESPN Premium C
+http://108.175.13.7/live/6ae633eb-e107-438b-9d4d-a5654c6daeb8/1a705f3918adc718/index.m3u8
+
+#EXTINF:-1 tvg-id="ESPN Premium C" tvg-logo="https://i.postimg.cc/MG9tgJrh/espn-premium.png" group-title="Deportes",ESPN Premium D
+http://108.175.13.7/live/6ae633eb-e107-438b-9d4d-a5654c6daeb8/4d508f2664e17240/index.m3u8
+
 #EXTINF:-1 tvg-id="ESPN A" tvg-logo="https://iili.io/JKrdlR4.png" group-title="Deportes",ESPN A
 http://181.115.239.66:8000/play/a00n/index.m3u8
 
