@@ -462,3 +462,22 @@ https://cdn-vods.nunchee.tv/55615ced-f5ef-450a-99b5-896f4c8a575f/index.m3u8?secu
 https://lpf.vod.immergo.tv/lpf-immergo/transcoded/324ffb1a-0df0-4b76-ac54-4cc89d849a96/hls/master.m3u8
 
 
+#EXTINF:-1 tvg-id="TNTSportsPremium.ar" tvg-logo="https://i.postimg.cc/WbsZGtb2/Fondo_Oscuro.png" group-title="Pack Fútbol Argentino TEST", TNT Sports Premium FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=9fb56301bc7687baf0b1a61def9a007a:947d2294ba67256827e8e97f267e71e0
+#KODIPROP:inputstream.adaptive.stream_headers=referer=https://portal.app.flow.com.ar
+#KODIPROP:inputstream.adaptive.stream_headers=origin=https://portal.app.flow.com.ar
+https://edge-live03-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk2NzY4MzQyIiwic2lwIjoiMzguMTkuOTEuNzMiLCJwYXRoIjoiL2xpdmUvYzZlZHMvVE5UX1Nwb3J0c19IRC9TQV9MaXZlX2Rhc2hfZW5jLyIsInNlc3Npb25fY2RuX2lkIjoiMDRkNmVhNWQxOTNmNDFlMyIsInNlc3Npb25faWQiOiJjYTgxMTg0MGYxODY3YjgyN2JkNWYyZWU4MDI4YTM5NS0xNzk2NTk1NTQxLTkxNyIsImNsaWVudF9pZCI6ImZsb3c6MTI1MzExNC0tZmxvdzoxMjUzMTE0OlAiLCJkZXZpY2VfaWQiOiJjYTgxMTg0MGYxODY3YjgyN2JkNWYyZWU4MDI4YTM5NSIsIm1heF9zZXNzaW9ucyI6MCwic2Vzc2lvbl9kdXJhdGlvbiI6MCwidXJsIjoiaHR0cHM6Ly8yMDEuMjM1LjY2LjEyMiIsImF1ZCI6IjM2MiIsInNvdXJjZXMiOls4NSwxNDQsMjEwLDg2LDg4XX0=.jYPszPGD_f1hGXpeFH8N47k16hD7lYYLCPE7jazfXAPaPlnHeDPUtMeYx0oHIo1chJIVKXBOU58lpd86u5YcSA==/live/c6eds/TNT_Sports_HD/SA_Live_dash_enc/TNT_Sports_HD.mpd
+
+
+#EXTINF:-1 tvg-id="EspnPremium.ar" tvg-logo="https://geo.edge.pontiscloud.com:9002/images/120/CH_LOGO/160/160/0/0/50191211073985.png" group-title="Pack Fútbol Argentino TEST", ESPN Premium FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key={c502892e037a9f34827147b2b24e42cf:2531bd34bec6c0e8fa4e07aedb261ade}
+#KODIPROP:inputstream.adaptive.stream_headers=referer=https://portal.app.flow.com.ar
+#KODIPROP:inputstream.adaptive.stream_headers=origin=https://portal.app.flow.com.ar
+https://edge-live10-hr.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk2NzY1OTgzIiwic2lwIjoiMzguMTkuOTEuNzMiLCJwYXRoIjoiL2xpdmUvYzdlZHMvRm94X1Nwb3J0c19QcmVtaXVuX0hEL1NBX0xpdmVfZGFzaF9lbmMvIiwic2Vzc2lvbl9jZG5faWQiOiJiZjcyYmEyNjJiNDNhMjBmIiwic2Vzc2lvbl9pZCI6ImNhODExODQwZjE4NjdiODI3YmQ1ZjJlZTgwMjhhMzk1LTE3OTY1OTMxODMtMTcyIiwiY2xpZW50X2lkIjoiZmxvdzoxMjUzMTE0LS1mbG93OjEyNTMxMTQ6UCIsImRldmljZV9pZCI6ImNhODExODQwZjE4NjdiODI3YmQ1ZjJlZTgwMjhhMzk1IiwibWF4X3Nlc3Npb25zIjowLCJzZXNzaW9uX2R1cmF0aW9uIjowLCJ1cmwiOiJodHRwczovLzIwMS4yMzUuNjYuMTIyIiwiYXVkIjoiMzE1Iiwic291cmNlcyI6Wzg1LDE0NCwyMTAsODYsODhdfQ==.LU31fqb8FYPLBrHVOtOA1VlVIi0dauNxxF79kwtd4ffJ0EwSMnhejUf1b2Irq3erKnX_yQ3eO-decABZgghtbA==/live/c7eds/Fox_Sports_Premiun_HD/SA_Live_dash_enc/Fox_Sports_Premiun_HD.mpd
+   
+
+
+
+
