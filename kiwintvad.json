@@ -1,10 +1,10 @@
 {
   "version": "0.0.14",
   "versionLite": "0.0.14",
-  "downloaderLink": "https://archive.org/download/kiwin-tv-lite-14-m/KiwinTvLite14M.apk",
-  "downloaderLinkLite": "https://archive.org/download/kiwin-tv-lite-14-m/KiwinTvLite14M.apk",
-  "downloaderCode": "5800709",
-  "downloaderCodeLite": "5800709",
+  "downloaderLink": "https://archive.org/download/kiwinTv014/kiwinTv014.apk",
+  "downloaderLinkLite": "https://archive.org/download/kiwinTv014/kiwinTv014.apk",
+  "downloaderCode": "1959202",
+  "downloaderCodeLite": "1959202",
   "costo": "Más de 20mil usuarios.",
   "publicidades": [
     {
