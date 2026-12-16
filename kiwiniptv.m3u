@@ -167,7 +167,7 @@ https://run-rucrl.otteravision.com/run/rucrl/rucrl_720.m3u8
 #EXTINF:0 tvg-logo="https://thumbs.dreamstime.com/b/logotipo-del-playboy-tv-en-un-formato-blanco-ai-aviable-vector-fondo-147814758.jpg" group-title="Adultos",Playboy TV(18+)
 http://45.188.229.33:8000/play/a1jm/index.m3u8
 #EXTINF:0 tvg-logo="https://i.imgur.com/4LFXPMk.png" group-title="Adultos",Venus(18+)
-http://152.231.29.139:8000/play/a0f1/index.m3u8
+http://45.188.229.33:8000/play/a0y7/index.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Sextreme_logo.png/250px-Sextreme_logo.png" group-title="Adultos",Sextreme(18+)
 http://45.188.229.33:8000/play/a1kp/index.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/en/f/fc/Exxxtasy_TV.png" group-title="Adultos", Exxtasy TV(18+)
